@@ -1,0 +1,8 @@
+node_modules
+sniper-config.json
+sniper-positions.json
+sniper-history.json
+sniper-manual-buys.json*
+*.log
+.env
+backups

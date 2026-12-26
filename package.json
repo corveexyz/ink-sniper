@@ -1,0 +1,23 @@
+{
+  "name": "ink-sniper",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Hookit sniper bot for Ink with a local web dashboard",
+  "type": "module",
+  "scripts": {
+    "start": "tsx scripts/sniper-ui.ts",
+    "sniper": "tsx scripts/ink-sniper.ts",
+    "test": "tsx --test test/logic.test.ts",
+    "test:fork": "tsx tools/fork-e2e.ts",
+    "typecheck": "tsc --noEmit",
+    "latency": "tsx tools/latency.ts"
+  },
+  "dependencies": {
+    "viem": "^2.56.6"
+  },
+  "devDependencies": {
+    "@types/node": "^20",
+    "tsx": "^4.19.2",
+    "typescript": "^5"
+  }
+}

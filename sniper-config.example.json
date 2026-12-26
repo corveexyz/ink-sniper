@@ -1,0 +1,36 @@
+{
+  "privateKey": "",
+  "extraPrivateKeys": [
+    "",
+    ""
+  ],
+  "activeWallets": 1,
+  "amountUnit": "usd",
+  "buyAmounts": [
+    "5",
+    "5",
+    "5"
+  ],
+  "maxTotalSpend": "30",
+  "priorityFeeGwei": "0.01",
+  "slippagePercent": 15,
+  "maxPoolFeePercent": 5,
+  "maxSnipeTaxPercent": 5,
+  "buyDelaySeconds": 0,
+  "maxLaunchAgeSeconds": 120,
+  "maxOpenPositions": 3,
+  "gasReserveEth": "0.0005",
+  "takeProfitPercent": 100,
+  "stopLossPercent": 20,
+  "trailStartPercent": 30,
+  "trailPercent": 20,
+  "maxHoldSeconds": 0,
+  "keywords": [],
+  "blockedKeywords": [
+    "test"
+  ],
+  "allowedDeployers": [],
+  "blockedDeployers": [],
+  "requireSocials": 0,
+  "rpcUrl": ""
+}
